@@ -1,5 +1,18 @@
-GRANDIA II COMMUNITY MOD — 0.2 PUBLIC TEST BUILD
+GRANDIA II COMMUNITY MOD — 0.3 PUBLIC TEST BUILD
 Equipment, visible weapons, character buffs, scene skipping and graphics options
+
+NEW IN 0.3
+----------
+176 unique newly AI-painted map textures replace 266 DDS files across 106 map
+folders: 4.86% of 3,625 unique inventoried map textures. The denominator also
+contains characters/effects. This is inventory coverage, not environment-only
+completion; the whole game and these areas are NOT fully repainted.
+Original alpha masks and native mipmaps are retained. No original RGB upscaling.
+Updated optional settings UI: independent enemy HP and damage at 1x/2x/3x,
+post AA, anisotropic filtering and native detail. Full existing mod included.
+The installer is now a 64-bit Windows EXE because of the larger texture payload.
+FSR 4/4.1 is not implemented. Selected scenes were checked, not a full campaign.
+See TEXTURE-COVERAGE-0.3.json and VALIDATION-0.3.json in the release assets.
 
 REQUIREMENTS AND COMPATIBILITY
 ------------------------------
@@ -21,7 +34,7 @@ ReShade/proxy-DLL or runtime-hook mods have not been tested together with this
 release. Existing conflicting files cause installation to stop before patching.
 Grand ReViSiON is not bundled and is not required.
 
-Windows 10/11, DirectX 11, Windows PowerShell 5.1 and .NET Framework 4.x are
+64-bit Windows 10/11, DirectX 11, Windows PowerShell 5.1 and .NET Framework 4.x are
 required. No Python, GitHub login, Nexus account or build tools are needed.
 The package runs offline and does not download components.
 
@@ -38,7 +51,7 @@ INSTALL
 -------
 1. Launch the unmodified game once to create its configuration, then close it.
 2. Keep a separate backup of your saves.
-3. Download and run Grandia-II-Mod-Setup-0.2.exe. No manual extraction needed.
+3. Download and run Grandia-II-Mod-Setup-0.3.exe. No manual extraction needed.
 4. Choose the folder containing grandia2.exe and click INSTALL MOD.
 5. Wait for successful completion. Originals are backed up automatically in
    .GrandiaII-CommunityMod inside your game directory. Keep this folder.
@@ -47,9 +60,10 @@ INSTALL
 
 Setup also offers Verify, Uninstall and Recover buttons. If your game folder
 requires elevated access, right-click Setup and choose Run as administrator.
-Do not install over another modded copy. If you have 0.1 installed, uninstall
-it using its original package first, then install 0.2. Your saves are retained;
-do not load modded saves between uninstalling 0.1 and installing 0.2.
+Do not install over another modded copy. Uninstall 0.1/0.2 with its matching
+installer first. Keep its .GrandiaII-CommunityMod backup folder safely outside
+the game folder, then install 0.3. Saves are retained; do not load modded saves
+while the mod is removed.
 The internal CMD/PowerShell files are implementation details, not required steps
 for users of the single-EXE installer. The commands later in this manual refer
 to the equivalent extracted-package operations. Use the Setup buttons instead.
@@ -137,8 +151,9 @@ In [Gameplay]:
   UltimaWeapons=0         disables ultimate-weapon runtime passives.
   EnemyDamageMultiplier=1 disables the direct enemy damage multiplier.
 Use AbilityBuffs=1, UltimaWeapons=1 and EnemyDamageMultiplier=3 to restore them.
-Enemy HP x3 is in the patched data and is NOT disabled by changing the damage
-setting. Use the complete uninstall to restore original enemy HP.
+Enemy HP is independent of the damage setting. In Grandia2-Launcher.exe, use
+Grafik und Spiel to select enemy HP and damage separately at 1x, 2x or 3x.
+Close the game before changing settings. Known HP variants pass verification.
 
 VERIFY / UNINSTALL / RECOVER
 ----------------------------
@@ -202,5 +217,5 @@ https://github.com/krogenth/G2DataGUI
 Grand ReViSiON was investigated but is not bundled:
 https://www.nexusmods.com/grandia2hdremaster/mods/4
 
-Only the release ZIP is intended for upload. Do not upload your game directory,
+Only the release installer and accompanying public documentation are intended for upload. Do not upload your game directory,
 local backups, saves, crash dumps or development/test installations.
