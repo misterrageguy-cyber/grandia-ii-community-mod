@@ -1,0 +1,211 @@
+GRANDIA II COMMUNITY MOD — 0.1 PUBLIC TEST BUILD
+Equipment, visible weapons, character buffs, scene skipping and graphics options
+
+REQUIREMENTS AND COMPATIBILITY
+------------------------------
+You must own and install Grandia II for Windows. This download does not contain
+the game executable, original game files, saves or the developer's backups.
+Modified game data is reconstructed from your own files using binary patches.
+
+Supported executable: grandia2.exe, file version 1.0.44.0, SHA-256:
+5C4A89D20BFB4862C0CB9CC3BF78398721759EDE74C52AA62432A1A3881D2369
+
+The tested installation is the GRANDIA HD Collection / GRANDIA II build.
+Store names such as Anniversary Edition do not establish binary compatibility.
+The installer checks the executable AND every required original data file.
+Other executable versions, including 1.2.0.0, are not supported by this release.
+Do not substitute an executable or bypass these checks to force installation.
+
+Use a clean, matching installation. Other equipment, model, script, renderer,
+ReShade/proxy-DLL or runtime-hook mods have not been tested together with this
+release. Existing conflicting files cause installation to stop before patching.
+Grand ReViSiON is not bundled and is not required.
+
+Windows 10/11, DirectX 11, Windows PowerShell 5.1 and .NET Framework 4.x are
+required. No Python, GitHub login, Nexus account or build tools are needed.
+The package runs offline and does not download components.
+
+LANGUAGE
+--------
+This installation guide is English. The current launcher, equipment guide and
+new item descriptions are German. Select German text in the original game to
+see the supplied new names/descriptions. This is not an English localization.
+The installer does not change your language, audio or controller settings.
+
+INSTALL
+-------
+1. Launch the unmodified game once so data/saves/config.ini exists, then exit.
+2. Keep a separate copy of your saves before starting a modded playthrough.
+   This installer does not edit or replace save files.
+3. Extract the complete ZIP into a normal folder. Do not run it inside the ZIP.
+   Keep the package outside the game folder, and keep it for uninstallation.
+4. Close Grandia II, its mod launcher and any existing mod helper.
+5. Double-click CHECK COMPATIBILITY.cmd. Enter the full game folder containing
+   grandia2.exe when prompted. Spaces in the folder name are supported.
+6. If the check succeeds, double-click INSTALL MOD.cmd and enter that folder.
+   The installer prepares and verifies every output before replacing files.
+   Original files and the journal are stored inside your game folder at:
+       .GrandiaII-CommunityMod
+   Do not delete this folder while the mod is installed.
+7. Open Grandia2-Launcher.exe in the game folder. You can create a shortcut to
+   it. Choose settings, then click SPIEL STARTEN (START GAME).
+
+If the installation directory requires administrator rights, run the CMD file
+as administrator. The scripts do not change your permanent PowerShell policy.
+Unsigned local scripts/programs are included; do not disable antivirus globally.
+
+The game executable itself is not patched on disk. Runtime features require
+the supplied helper and D3D11 renderer extension. Starting grandia2.exe directly
+does not start the helper and therefore does not enable all mod features.
+The helper starts automatically from the mod launcher.
+
+GRAPHICS
+--------
+Installation preserves your current game resolution, fullscreen mode and AA.
+Configure these for your own display before playing; another user's 4K setup
+is not imposed on your computer.
+
+Launcher: Grafik und Spiel = Graphics and gameplay.
+  Natives 4K = native 3840 x 2160 rendering.
+  Kantenglaettung = anti-aliasing; select 8x MSAA for the quality preset.
+  Vollbild = fullscreen.
+  Einstellungen speichern = save settings.
+
+The default renderer configuration enables the 60 FPS field extension, frame
+pacing, technique bonuses and enemy damage x3. FSR 1 is off by default.
+The renderer interpolates field characters/camera while preserving the original
+simulation rate and third-person camera. This is not a blanket 60 FPS guarantee.
+
+On a 1440p AMD display, enable Virtual Super Resolution before selecting 4K
+fullscreen: AMD Software: Adrenalin Edition > Settings > Display > select your
+display > Virtual Super Resolution > Enabled. Some Adrenalin layouts place
+Display under Gaming. The installer does not modify your driver or desktop.
+
+FSR 1 (EASU + RCAS) is optional. Available modes: Ultra Quality, Quality,
+Balanced and Performance, with 4K output. Native 4K is the quality-first option.
+FSR 4 / 4.1 IS NOT INCLUDED AS A WORKING FEATURE. This package does not include
+the experimental FSR 4.1 bridge. Anti-aliasing is up to 8x MSAA, not 64x AA.
+
+SCENE SKIP CONTROLS
+-------------------
+Hold F8 for one second while the game is focused. Short taps do nothing.
+Controller default: hold Back / View for one second (XInput).
+Change the button under Szenen ueberspringen in the launcher.
+F9 cancels a running skip. Controller mappings for normal gameplay are retained.
+
+Videos use the game's existing skip behavior. Scripted scenes/dialogues execute
+their native event logic without showing intermediate frames, aiming to reach
+the next controllable state. Skipping stops for dialogue decisions and battle
+starts; it never chooses an answer. Loading can still take time. A safety limit
+may stop an unsupported/non-progressing scene. Every scene has not been tested.
+
+EQUIPMENT AND COMBAT
+--------------------
+70 new equipment items: 42 weapons (seven per character), 12 armor pieces and
+16 accessories, including 12 rings. Original equipment remains obtainable.
+New equipment is distributed through fixed pickups and monster drops.
+The nine new monster-drop weapons have a nominal 5% chance per eligible enemy;
+rare original drops are checked first. Multiple enemies provide multiple rolls.
+
+New weapon models follow the equipped item ID, including switches in battle.
+Subtle closed mouths are included for all six characters and both Roan forms.
+Federklinge, Felsliturgie and Sturmkreis grant usable equipment actions under
+Gegenstaende > Akt. Ausrst. only while the corresponding weapon is equipped.
+
+30 special-move entries, including Prince Roan's variants, grant additional
+temporary self/party buffs. Original move effects remain. Buffs last three of
+the affected character's actions; repeating the same bonus refreshes its timer.
+
+Six late-game ultimate weapons:
+Ryudo / Aetherkrone: all nine attributes +50%; SP costs halved.
+Elena / Himmlische Gnade: action/movement x3; HP healing x2; supported HP-healing
+  spells and Droplets of Life are free in battle.
+Millenia / Arkanes Gericht: damage x2; MP costs halved.
+Roan / Chronoklinge: action/movement x3; one extra normal attack action.
+Mareg / Rubintitan: total attack and defense x10.
+Tio / Astraler Hexareif: action/movement x3; six normal combo hits.
+Bonuses are equipment-dependent, not permanent multipliers on saved base stats.
+Late pickups are in Ghoss Forest East and the Great Rift. Previously collected
+pickups are not reset, so a new playthrough is recommended for all new finds.
+
+All normal enemies and bosses have HP x3 in Normal and Hard. Supported direct
+enemy damage is x3. Separate poison/status ticks and scripted damage are not
+automatically multiplied. Rewards, AI and original important drops are retained.
+This is a deliberately powerful equipment / harder enemies setup, not a fully
+balanced or exhaustively tested overhaul.
+
+OPTIONAL RUNTIME SETTINGS
+-------------------------
+Close the game/helper before editing GrandiaRenderer.ini in the game folder.
+In [Gameplay]:
+  AbilityBuffs=0          disables extra special-technique buffs.
+  UltimaWeapons=0         disables ultimate-weapon runtime passives.
+  EnemyDamageMultiplier=1 disables the direct enemy damage multiplier.
+Use AbilityBuffs=1, UltimaWeapons=1 and EnemyDamageMultiplier=3 to restore them.
+Enemy HP x3 is in the patched data and is NOT disabled by changing the damage
+setting. Use the complete uninstall to restore original enemy HP.
+
+VERIFY / UNINSTALL / RECOVER
+----------------------------
+VERIFY INSTALLATION.cmd checks installed fixed files and original backups.
+Launcher-editable mod settings may change without failing verification.
+
+To uninstall: close the game, launcher and helper; run UNINSTALL MOD.cmd and
+select the same game folder. Originals are verified and restored. Added fixed
+files are removed. Changed mod settings are archived before removal. Other
+files, logs, saves and your game configuration are left alone.
+The original-backup folder remains as an audit/recovery record.
+
+Use a pre-mod save when returning to the unmodified game. Saves containing new
+item IDs require the corresponding mod data; uninstall does not convert saves.
+
+An ordinary installation error triggers rollback. If Windows or the installer
+was terminated during copying, run RECOVER INTERRUPTED INSTALL.cmd. It restores
+the files recorded as touched in the journal. Keep the backup folder intact.
+If uninstallation was interrupted, run UNINSTALL MOD.cmd again or use Recover.
+If preparation fails before a journal exists, no game files were replaced;
+move the incomplete .GrandiaII-CommunityMod folder aside before trying again.
+After uninstall, move the retained journal folder outside the game directory
+if you want to reinstall. Keep it until you no longer need its backups.
+
+COMMAND LINE (optional)
+-----------------------
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install-Mod.ps1 -Mode Check -GameRoot "D:\Games\GRANDIA II"
+Modes: Check, Install, Verify, Uninstall, Recover.
+
+TROUBLESHOOTING AND TEST COVERAGE
+--------------------------------
+Incompatible executable/data: use the supported clean build. Do not force patch.
+Missing config: start the original game once, close it, then retry.
+F8 does nothing: focus the game, hold a full second and start through the mod
+  launcher. The helper must be running at the same privilege level as the game.
+Wrong weapon visual: confirm the helper started; restart via the mod launcher.
+Black screen: check display support and choose a supported native resolution
+  with fullscreen off in the launcher before restarting.
+
+Logs: GrandiaRenderer.log and Grandia2-Skip/Grandia2-Skip.log in the game folder.
+Report the scene, equipment, settings, reproduction steps and relevant log tail.
+Check logs for personal filesystem paths before sharing them publicly.
+
+Targeted tests covered opening/Carbo skips, a dialogue choice, a party join and
+item grant, battle transitions, native weapon changes, ultimate effects and
+native save serialization. A complete story playthrough was not performed.
+Recorded renderer tests were about 60 FPS in the field and 59.8 FPS in battle;
+render timing is not proof of perfectly paced display output everywhere.
+Elena's ultimate field healing and field stat display were not separately
+confirmed. Not every scene, weapon animation or ability combination was tested.
+
+CREDITS
+-------
+Unofficial community project, not affiliated with the original game developers
+or publisher. Original game assets are reconstructed from the user's own copy.
+Custom weapon textures derive from supplied AI-generated weapon designs.
+AMD FidelityFX FSR 1: AMD GPUOpen; license included in THIRD-PARTY-NOTICES.txt
+and in the installed GrandiaRenderer/fsr/LICENSE.txt.
+G2DataGUI was used as a reference for data formats:
+https://github.com/krogenth/G2DataGUI
+Grand ReViSiON was investigated but is not bundled:
+https://www.nexusmods.com/grandia2hdremaster/mods/4
+
+Only the release ZIP is intended for upload. Do not upload your game directory,
+local backups, saves, crash dumps or development/test installations.
