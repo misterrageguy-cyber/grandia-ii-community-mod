@@ -4,9 +4,9 @@ An unofficial equipment, combat, visual and quality-of-life mod for the supporte
 
 ## Download and installation
 
-Download the **ZIP from [Releases](https://github.com/misterrageguy-cyber/grandia-ii-community-mod/releases)**, extract it, read [INSTALLATION-EN.txt](INSTALLATION-EN.txt), then run `CHECK COMPATIBILITY.cmd` followed by `INSTALL MOD.cmd`.
+Download **Grandia-II-Mod-Setup-0.2.exe** from [Releases](https://github.com/misterrageguy-cyber/grandia-ii-community-mod/releases), choose your game folder and click **INSTALL MOD**. See [INSTALLATION-EN.txt](INSTALLATION-EN.txt) for details.
 
-Start the game through `Grandia2-Launcher.exe` after installation.
+After installation, start **grandia2.exe normally**. The mod helper starts automatically; no separate launcher is required.
 
 ## Features
 
@@ -22,9 +22,9 @@ Start the game through `Grandia2-Launcher.exe` after installation.
 
 ## Compatibility and current limitations
 
-**Public test build 0.1.** Requires the exact supported `grandia2.exe` version **1.0.44.0**, plus matching original data files. The installer checks compatibility. A store's edition name alone does not establish compatibility.
+**Public test build 0.2.** Requires the exact supported `grandia2.exe` version **1.0.44.0**, plus matching original data files. The installer checks compatibility. A store's edition name alone does not establish compatibility.
 
-The installation guide is English; the current launcher and new equipment text are German. Select German game text for the supplied item names/descriptions.
+The installer follows Windows UI language (English/German). All 70 added equipment items and 30 technique bonus entries have English and German text. Existing game language settings are preserved. The optional old advanced-settings UI remains German. Uninstall 0.1 with its original installer before installing 0.2.
 
 **FSR 4/4.1 is not a working feature of this release.** There is no guarantee of locked 60 FPS throughout the game. Targeted tests have been performed, but not a full campaign or every scene/ability combination. See the installation guide for details.
 

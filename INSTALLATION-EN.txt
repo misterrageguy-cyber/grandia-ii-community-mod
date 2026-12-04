@@ -1,4 +1,4 @@
-GRANDIA II COMMUNITY MOD — 0.1 PUBLIC TEST BUILD
+GRANDIA II COMMUNITY MOD — 0.2 PUBLIC TEST BUILD
 Equipment, visible weapons, character buffs, scene skipping and graphics options
 
 REQUIREMENTS AND COMPATIBILITY
@@ -27,37 +27,32 @@ The package runs offline and does not download components.
 
 LANGUAGE
 --------
-This installation guide is English. The current launcher, equipment guide and
-new item descriptions are German. Select German text in the original game to
-see the supplied new names/descriptions. This is not an English localization.
-The installer does not change your language, audio or controller settings.
+The installer automatically uses English on English Windows systems and German
+on German Windows systems. New item names/descriptions and special-move bonus
+descriptions are supplied in English and German. The existing game text-language
+selection is preserved; the original game's first-run launcher defaults to the
+Windows UI language. English game text is text_language=0; German is 3.
+The optional old advanced mod launcher and helper settings are still German.
 
 INSTALL
 -------
-1. Launch the unmodified game once so data/saves/config.ini exists, then exit.
-2. Keep a separate copy of your saves before starting a modded playthrough.
-   This installer does not edit or replace save files.
-3. Extract the complete ZIP into a normal folder. Do not run it inside the ZIP.
-   Keep the package outside the game folder, and keep it for uninstallation.
-4. Close Grandia II, its mod launcher and any existing mod helper.
-5. Double-click CHECK COMPATIBILITY.cmd. Enter the full game folder containing
-   grandia2.exe when prompted. Spaces in the folder name are supported.
-6. If the check succeeds, double-click INSTALL MOD.cmd and enter that folder.
-   The installer prepares and verifies every output before replacing files.
-   Original files and the journal are stored inside your game folder at:
-       .GrandiaII-CommunityMod
-   Do not delete this folder while the mod is installed.
-7. Open Grandia2-Launcher.exe in the game folder. You can create a shortcut to
-   it. Choose settings, then click SPIEL STARTEN (START GAME).
+1. Launch the unmodified game once to create its configuration, then close it.
+2. Keep a separate backup of your saves.
+3. Download and run Grandia-II-Mod-Setup-0.2.exe. No manual extraction needed.
+4. Choose the folder containing grandia2.exe and click INSTALL MOD.
+5. Wait for successful completion. Originals are backed up automatically in
+   .GrandiaII-CommunityMod inside your game directory. Keep this folder.
+6. Launch grandia2.exe normally, or click PLAY in Setup. The renderer starts
+   the mod helper automatically in the background. No mod launcher is required.
 
-If the installation directory requires administrator rights, run the CMD file
-as administrator. The scripts do not change your permanent PowerShell policy.
-Unsigned local scripts/programs are included; do not disable antivirus globally.
-
-The game executable itself is not patched on disk. Runtime features require
-the supplied helper and D3D11 renderer extension. Starting grandia2.exe directly
-does not start the helper and therefore does not enable all mod features.
-The helper starts automatically from the mod launcher.
+Setup also offers Verify, Uninstall and Recover buttons. If your game folder
+requires elevated access, right-click Setup and choose Run as administrator.
+Do not install over another modded copy. If you have 0.1 installed, uninstall
+it using its original package first, then install 0.2. Your saves are retained;
+do not load modded saves between uninstalling 0.1 and installing 0.2.
+The internal CMD/PowerShell files are implementation details, not required steps
+for users of the single-EXE installer. The commands later in this manual refer
+to the equivalent extracted-package operations. Use the Setup buttons instead.
 
 GRAPHICS
 --------
@@ -177,9 +172,9 @@ TROUBLESHOOTING AND TEST COVERAGE
 --------------------------------
 Incompatible executable/data: use the supported clean build. Do not force patch.
 Missing config: start the original game once, close it, then retry.
-F8 does nothing: focus the game, hold a full second and start through the mod
-  launcher. The helper must be running at the same privilege level as the game.
-Wrong weapon visual: confirm the helper started; restart via the mod launcher.
+F8 does nothing: focus the game and hold a full second. Check the renderer
+  log for helper_autostart and the helper log for startup/attach errors. The helper must be running at the same privilege level as the game.
+Wrong weapon visual: confirm automatic helper startup succeeded, then restart.
 Black screen: check display support and choose a supported native resolution
   with fullscreen off in the launcher before restarting.
 
