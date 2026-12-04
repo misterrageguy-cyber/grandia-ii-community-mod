@@ -1,5 +1,6 @@
 # Grandia II Community Mod
 
+![Grandia II Community Mod artwork](https://github.com/user-attachments/assets/6f8abef7-42ad-4b31-9b3c-f3fb45766793)
 
 An unofficial equipment, combat, visual and quality-of-life mod for the supported Windows build of Grandia II.
 
