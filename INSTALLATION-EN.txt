@@ -1,7 +1,18 @@
-GRANDIA II COMMUNITY MOD — 0.3 PUBLIC TEST BUILD
+GRANDIA II ASCENSION — 0.4 PUBLIC TEST BUILD
 Equipment, visible weapons, character buffs, scene skipping and graphics options
 
-NEW IN 0.3
+NEW IN 0.4
+----------
+Party-aware merchant stock, 88 additional merchant items, current weapon-switch
+helper/renderer fixes and a duplicate German translation-key crash fix.
+All 158 items have clearer English/German descriptions directly in shop and
+equipment menus. Active equipment actions are distinct from passive effects.
+ACT -3 means three fewer action-stat points, not three lost turns. Wind attack
+power 80 is a calculation value, not guaranteed 80 HP damage. Active equipment
+actions are selected through Items > Use Equipment (Gegenstaende > Akt. Ausrst.).
+See EQUIPMENT-VALIDATION-0.4.json and VALIDATION-0.4.json in the release assets.
+
+RETAINED FROM 0.3
 ----------
 176 unique newly AI-painted map textures replace 266 DDS files across 106 map
 folders: 4.86% of 3,625 unique inventoried map textures. The denominator also
@@ -51,7 +62,7 @@ INSTALL
 -------
 1. Launch the unmodified game once to create its configuration, then close it.
 2. Keep a separate backup of your saves.
-3. Download and run Grandia-II-Mod-Setup-0.3.exe. No manual extraction needed.
+3. Download and run Grandia-II-Ascension-Setup-0.4.exe. No manual extraction needed.
 4. Choose the folder containing grandia2.exe and click INSTALL MOD.
 5. Wait for successful completion. Originals are backed up automatically in
    .GrandiaII-CommunityMod inside your game directory. Keep this folder.
@@ -60,9 +71,9 @@ INSTALL
 
 Setup also offers Verify, Uninstall and Recover buttons. If your game folder
 requires elevated access, right-click Setup and choose Run as administrator.
-Do not install over another modded copy. Uninstall 0.1/0.2 with its matching
+Do not install over another modded copy. Uninstall 0.1/0.2/0.3 with its matching
 installer first. Keep its .GrandiaII-CommunityMod backup folder safely outside
-the game folder, then install 0.3. Saves are retained; do not load modded saves
+the game folder, then install 0.4. Saves are retained; do not load modded saves
 while the mod is removed.
 The internal CMD/PowerShell files are implementation details, not required steps
 for users of the single-EXE installer. The commands later in this manual refer
@@ -110,9 +121,12 @@ may stop an unsupported/non-progressing scene. Every scene has not been tested.
 
 EQUIPMENT AND COMBAT
 --------------------
-70 new equipment items: 42 weapons (seven per character), 12 armor pieces and
+158 new equipment items: 108 weapons (18 per character), 34 armor/head pieces and
 16 accessories, including 12 rings. Original equipment remains obtainable.
-New equipment is distributed through fixed pickups and monster drops.
+New equipment is distributed through fixed pickups, monster drops and merchants.
+66 merchant weapons and 22 merchant armor/head items are spread across all 11
+shop locations. New merchant weapons are offered only for current party members,
+including both Roan forms and Elena/Millenia changes. Original stock is retained.
 The nine new monster-drop weapons have a nominal 5% chance per eligible enemy;
 rare original drops are checked first. Multiple enemies provide multiple rolls.
 
